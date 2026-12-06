@@ -1,5 +1,6 @@
 {
   "name": "testhive",
+  "license": "MIT",
   "private": true,
   "scripts": {
     "web:dev": "pnpm --filter @testhive/web dev",
